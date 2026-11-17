@@ -2,7 +2,7 @@
 
 **Idioma:** [English](README.md) · Español
 
-Una colección de 92 skills que codifican ingeniería de software disciplinada, razonamiento forense y construcción orientada a seguridad — para Claude Code, Codex, Kimi y otros agentes de IA para código. En Claude Code, cada skill se activa automáticamente cuando la conversación coincide con sus condiciones de trigger, inyectando metodología sin que el usuario tenga que pedirla. Los agentes sin ese mecanismo de auto-activación igual pueden usar las mismas skills: apuntá un `AGENTS.md` o system prompt a los archivos `SKILL.md` correspondientes, o cargá uno directamente como contexto cuando aplican sus condiciones de trigger — la metodología de cada archivo es agnóstica del agente, aunque el mecanismo de carga no lo sea.
+Una colección de 93 skills que codifican ingeniería de software disciplinada, razonamiento forense y construcción orientada a seguridad — para Claude Code, Codex, Kimi y otros agentes de IA para código. En Claude Code, cada skill se activa automáticamente cuando la conversación coincide con sus condiciones de trigger, inyectando metodología sin que el usuario tenga que pedirla. Los agentes sin ese mecanismo de auto-activación igual pueden usar las mismas skills: apuntá un `AGENTS.md` o system prompt a los archivos `SKILL.md` correspondientes, o cargá uno directamente como contexto cuando aplican sus condiciones de trigger — la metodología de cada archivo es agnóstica del agente, aunque el mecanismo de carga no lo sea.
 
 Estas skills forman un sistema coherente construido sobre la semiótica triádica de Charles Sanders Peirce y el bucle de inferencia abductiva (abducción → deducción → inducción). Cubren el ciclo de vida completo de ingeniería: investigación, construcción, parcheo, pruebas, auditoría y hardening.
 
@@ -14,7 +14,7 @@ Estas skills forman un sistema coherente construido sobre la semiótica triádic
 
 La colección separada [`red-team/`](red-team/README.es.md) reúne 79 skills de evaluación de seguridad reescritas con metodología y 28 copias de skills existentes. Sirve para revisiones autorizadas de repositorios, trabajo en laboratorios controlados y validación de detecciones. Leé la [guía en español](red-team/README.es.md), la [versión en inglés](red-team/README.md), el [mapa de cobertura de las fuentes](red-team/COVERAGE.md) y el [registro de validación](red-team/VALIDATION.md).
 
-Elegí un solo alcance de descubrimiento por vez: `python3 -B red-team/catalog.py general` selecciona las 92 skills listadas acá; `python3 -B red-team/catalog.py red-team` selecciona la colección separada de 107. La carpeta por sí sola no configura el descubrimiento automático de un agente.
+Elegí un solo alcance de descubrimiento por vez: `python3 -B red-team/catalog.py general` selecciona las 93 skills listadas acá; `python3 -B red-team/catalog.py red-team` selecciona la colección separada de 107. La carpeta por sí sola no configura el descubrimiento automático de un agente.
 
 ## Skills
 
@@ -112,6 +112,7 @@ Elegí un solo alcance de descubrimiento por vez: `python3 -B red-team/catalog.p
 | 90 | `known-defect-disposition` | Process | La severidad controla la urgencia de respuesta, no autoriza negligencia — P2/P4 son defectos conocidos que requieren disposición, no un backlog silencioso; diferir exige antes un análisis de escalamiento (¿la interacción, composición o control adversarial puede subir la severidad?) y un registro estructurado en `PENDING_BUGS.md` con razón, exposición aceptada y trigger de revisión. "No bloquea el trabajo actual" es planificación, no una disposición. |
 | 91 | `terminal-first` | Interacción del agente | Operar una computadora/servicio/dashboard en nombre de un usuario con alta necesidad de asistencia — jerarquía de ejecución CLI/API/script antes que cualquier GUI, delegación de navegador operado por el agente antes que operado por la persona, un paso a la vez sin asumir memoria de la UI cuando la persona debe actuar en persona, y detenerse a re-anclar en vez de repetir con otras palabras cuando un paso no funcionó. |
 | 92 | `working-on-main` | Interacción del agente | Varios agentes trabajando directo sobre `main` en los repos propios en solitario, al estilo línea de cocina — cada uno dueño de su parte, ninguno asume que el paso anterior de otro está bien hecho, coordinación por copy-paste o un `.md` compartido; tag de freeze pusheado al remoto antes de cualquier cambio importante; rama solo cuando algo ya funciona y se extiende en una dirección genuinamente experimental. |
+| 93 | `guts` | Gobernanza de evidencia | Seguir datos no confiables a través de artefactos derivados, residuos, reingesta y supervivencia preservando la procedencia de la evidencia; se activa ante pérdida de procedencia, envenenamiento de memoria, residuos fecales/caca y logs reingeridos. |
 
 ### Bucle de percepción frontend / UX
 

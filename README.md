@@ -2,7 +2,7 @@
 
 **Language:** English · [Español](README.es.md)
 
-A collection of 92 skills that encode disciplined software engineering, forensic reasoning, and security-first construction — for Claude Code, Codex, Kimi, and other AI coding agents. In Claude Code, each skill activates automatically when the conversation matches its trigger conditions, injecting methodology without requiring the user to ask for it. Agents without that auto-trigger mechanism can still use the same skills: point an `AGENTS.md` or system prompt at the relevant `SKILL.md` files, or load one directly as context when its trigger conditions apply — the methodology in each file is agent-agnostic even where the loading mechanism isn't.
+A collection of 93 skills that encode disciplined software engineering, forensic reasoning, and security-first construction — for Claude Code, Codex, Kimi, and other AI coding agents. In Claude Code, each skill activates automatically when the conversation matches its trigger conditions, injecting methodology without requiring the user to ask for it. Agents without that auto-trigger mechanism can still use the same skills: point an `AGENTS.md` or system prompt at the relevant `SKILL.md` files, or load one directly as context when its trigger conditions apply — the methodology in each file is agent-agnostic even where the loading mechanism isn't.
 
 These skills form a coherent system built on Charles Sanders Peirce's triadic semiotics and the abductive inference loop (abduction → deduction → induction). They cover the full engineering lifecycle: investigation, construction, patching, testing, auditing, and hardening.
 
@@ -14,7 +14,7 @@ These skills form a coherent system built on Charles Sanders Peirce's triadic se
 
 The separate [`red-team/`](red-team/README.md) collection brings together 79 methodologically rewritten security assessment skills and 28 snapshots of existing skills. It supports authorized repository reviews, controlled lab work and detection validation. Read its [English guide](red-team/README.md), [Spanish guide](red-team/README.es.md), [source coverage map](red-team/COVERAGE.md) and [validation record](red-team/VALIDATION.md).
 
-Choose one discovery scope at a time: `python3 -B red-team/catalog.py general` selects the 92 skills listed here; `python3 -B red-team/catalog.py red-team` selects the separate 107-skill collection. The folder alone does not configure an agent's automatic discovery.
+Choose one discovery scope at a time: `python3 -B red-team/catalog.py general` selects the 93 skills listed here; `python3 -B red-team/catalog.py red-team` selects the separate 107-skill collection. The folder alone does not configure an agent's automatic discovery.
 
 ## Skills
 
@@ -112,6 +112,7 @@ Choose one discovery scope at a time: `python3 -B red-team/catalog.py general` s
 | 90 | `known-defect-disposition` | Process | Severity controls response urgency, not neglect — P2/P4 are known defects requiring disposition, not a silent backlog; deferral is gated on an escalation analysis (can interaction, composition, or adversarial control raise the severity) and recorded in a structured `PENDING_BUGS.md` entry with reason, accepted exposure, and a revisit trigger. "Not blocking current work" is scheduling, not a disposition. |
 | 91 | `terminal-first` | Agent interaction | Operating a computer/service/dashboard on behalf of a user with high assistance needs — a CLI/API/script execution hierarchy before any GUI, agent-operated browser delegation before human-operated, one step at a time with no assumed UI memory when the user must act personally, and stopping to re-anchor rather than rephrasing when a step didn't land. |
 | 92 | `working-on-main` | Agent interaction | Multiple agents working directly on `main` on the user's own solo repositories, kitchen-line style — each owns its piece, none assumes another's step was done right, coordination via copy-paste or a shared `.md`; a remote-pushed freeze tag before any significant change; a branch only once something already works and is being extended in a genuinely experimental direction. |
+| 93 | `guts` | Evidence governance | Following untrusted data through derived artifacts, residue, re-ingestion, and survival while preserving evidence provenance; activates on provenance loss, memory poisoning, fecal/caca residue, and re-ingested logs. |
 
 ### Frontend / UX perception loop
 
