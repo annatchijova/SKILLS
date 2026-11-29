@@ -1,6 +1,6 @@
 ---
 name: destination-driven-construction
-description: Build toward a chosen, ambitious final product in coherent levels — each one architecturally compatible with the destination, useful standalone, and carrying the invariants (security, persistence, authority boundaries) it will need later, never bolted on afterward. Use whenever planning or building a project meant to be kept, used, or maintained — including a hackathon project. Trigger on "let's scope this as an MVP", "build a quick prototype first", "we'll add security/tests/proper persistence later", "hackathon deadline", "what should v1 include", or any plan that phases work by technical concern (auth now, security later) instead of by a coherent state of the target product. Never suggest MVP-shaped scoping unless explicitly asked, even under a deadline. Composes with secure-by-construction (invariant inheritance), red-team-auditing (per-level and integrated adversarial review), and falsifiable-testing (explicit boundary on validation cadence — see below, this skill does not invent a TDD requirement).
+description: Build toward a chosen, ambitious final product in coherent levels — each one architecturally compatible with the destination, useful standalone, and carrying the invariants (security, persistence, authority boundaries) it will need later, never bolted on afterward. Use whenever planning or building a project meant to be kept, used, or maintained — including a project-sprint project. Trigger on "let's scope this as an MVP", "build a quick prototype first", "we'll add security/tests/proper persistence later", "project-sprint deadline", "what should v1 include", or any plan that phases work by technical concern (auth now, security later) instead of by a coherent state of the target product. Never suggest MVP-shaped scoping unless explicitly asked, even under a deadline. Composes with secure-by-construction (invariant inheritance), red-team-auditing (per-level and integrated adversarial review), and falsifiable-testing (explicit boundary on validation cadence — see below, this skill does not invent a TDD requirement).
 ---
 
 # Destination-Driven Construction
@@ -79,7 +79,7 @@ Each level **MUST** be:
 
 ## Reduce depth, not integrity
 
-Under a real time constraint (a hackathon deadline, a sprint boundary), the
+Under a real time constraint (a project-sprint deadline, a sprint boundary), the
 correct response is to **reach fewer levels, built correctly** — never to
 build thin, precarious versions of every planned level to maximize apparent
 feature coverage. Five levels built with their invariants intact are a
@@ -89,7 +89,7 @@ eight labels.
 
 **MUST NOT** suggest scoping down to an MVP, a "quick version for the demo,"
 or a prototype that the author does not intend to keep — not even under a
-hackathon deadline — unless the author explicitly asks for that trade-off.
+project-sprint deadline — unless the author explicitly asks for that trade-off.
 The default assumption for this author's projects is that the system is
 meant to be kept, used, or maintained afterward; treat a deadline as a
 reason to reduce the number of levels attempted, not as a reason to lower

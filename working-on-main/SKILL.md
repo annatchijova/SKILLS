@@ -97,7 +97,7 @@ Check before defaulting to this mode, not after:
   the same `main` concurrently — this whole model assumes one human
   orchestrating several agents, not several humans.
 - The repository is a disqualifying context with its own frozen/branch-only
-  rule (e.g. a hackathon repo under submission freeze) — that rule wins
+  rule (e.g. a project-sprint repo under delivery freeze) — that rule wins
   outright.
 - A CLAUDE.md, AGENTS.md, or CONTRIBUTING file in that repository states a
   branch or PR requirement — repo-local instructions override this
@@ -135,5 +135,5 @@ This skips branch-naming, PR-opening, and per-agent-branch ceremony. It does
       "genuinely experimental" conditions held, and was merged or deleted
       once the experiment resolved.
 - [ ] Any repo-local branching/PR requirement (CLAUDE.md, AGENTS.md,
-      CONTRIBUTING, hackathon freeze) was checked and takes precedence when
+      CONTRIBUTING, project-sprint freeze) was checked and takes precedence when
       present.

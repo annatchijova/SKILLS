@@ -7,7 +7,7 @@ description: Systematic assessment of a codebase's living, dead, and fossil modu
 
 A methodology for scanning a codebase at the *module* level — not individual lines or functions, but whole files and namespaces — to answer: what is alive, what is dead, what is dangerous, and what should be done about each.
 
-It exists because mature codebases accumulate modules faster than they retire them. Every feature added, every refactor attempted, every hackathon prototype committed leaves artifacts. Over months and years, the ratio of live code to fossil code degrades silently until nobody is confident about what is safe to touch, what is safe to delete, and what looks dead but is load-bearing.
+It exists because mature codebases accumulate modules faster than they retire them. Every feature added, every refactor attempted, every project-sprint prototype committed leaves artifacts. Over months and years, the ratio of live code to fossil code degrades silently until nobody is confident about what is safe to touch, what is safe to delete, and what looks dead but is load-bearing.
 
 The prime directive:
 
@@ -154,7 +154,7 @@ The assessment report, the commit messages, and the bug tracker entries ARE the 
 A health assessment is not a one-time event. Schedule it:
 
 - **After every major feature** — new features add modules; assess whether they also orphaned old ones.
-- **After every hackathon or prototype sprint** — prototypes that do not graduate to production are the primary source of DEAD_WEIGHT.
+- **After every project-sprint or prototype sprint** — prototypes that do not graduate to production are the primary source of DEAD_WEIGHT.
 - **Quarterly for mature projects** — even without major changes, dependency drift and team turnover create fossils.
 
 Each assessment should compare against the previous one: how many modules were added, how many were retired, and whether the fossil ratio is improving or degrading.
