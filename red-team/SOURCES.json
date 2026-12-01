@@ -11,7 +11,7 @@
     },
     {
       "source": "agent-trust-boundaries/SKILL.md",
-      "sha256": "4d8b853663107b59ac9944232917cf98b3db5a32a1bf10c353f60b6eb7d70120"
+      "sha256": "db0bd19c93f2ddacf6c07c825ac876fa90ab8bfeef2f8e3097d306932c351cc3"
     },
     {
       "source": "atomic-state-mutation/SKILL.md",
@@ -35,23 +35,23 @@
     },
     {
       "source": "claim-provenance-discipline/SKILL.md",
-      "sha256": "2bd51ff6ec55158782aab486366303194d8718a32e896c3e08351a2e4539e258"
+      "sha256": "308167bbf1bc3ef8494b22b3d20a462ab20662e5f62e356fe1cc51378d4f5edf"
     },
     {
       "source": "cloud-control-plane-reasoning/SKILL.md",
-      "sha256": "6ce6ffd1c724c1ed0de1e8de75853334a99767f3630cfd4e680d799509cec2d4"
+      "sha256": "b7aab21d1858ff49539459bb867bb657ea790b6b547d4df2e492874488ccd254"
     },
     {
       "source": "concurrency-reasoning/SKILL.md",
-      "sha256": "cce54bf5d1e6e9149c4d96156fa8efef6e53ec8858bfa6d092fa4db4069822ba"
+      "sha256": "c7d964c170467dba4e7bbab0d226b4a7ec6e49a19945f9b1fc504a79fbaca6fd"
     },
     {
       "source": "container-trust-boundary/SKILL.md",
-      "sha256": "257c0c9b36260d247ddd58810f0e9fab956d2bcfbdcb2e92d136524e8687156f"
+      "sha256": "2d3dc30d3a706456e40d1e1d8b61f4887c6da54ce3100f67f7f686518647c54d"
     },
     {
       "source": "dependency-provenance/SKILL.md",
-      "sha256": "9507f18ed8ea87149eded143b539060ba4e8ad84035ba4b0d0129955511a252d"
+      "sha256": "00377f09a6022adc1d7b809627fc3164de55e7a8e8318aeecabf6d36d18f814f"
     },
     {
       "source": "detection-engineering/SKILL.md",
@@ -83,11 +83,11 @@
     },
     {
       "source": "exploitability-triage/SKILL.md",
-      "sha256": "87c7efe3db0f29f5704c4d1f03e68e98019acde387d79b3a921473c6f5db180f"
+      "sha256": "0b3156214865a3275d21dc90a8a080ec32d1d03dfd4a344e1c920c34e475379b"
     },
     {
       "source": "falsifiable-testing/SKILL.md",
-      "sha256": "bad816f7aed59d8bdc3e371117458fcdfe79db8e272ceb3efbda20ba2cefa2ea"
+      "sha256": "0754333eefee6baa34135fda48e4c63ecd087f4ffcd61c814f12dce746f45079"
     },
     {
       "source": "finding-custody/SKILL.md",
@@ -95,7 +95,7 @@
     },
     {
       "source": "forensic-logging-design/SKILL.md",
-      "sha256": "01026b17833efbabd01fb9ce761ad9c89ca7449fc546df7429b9a658561c86c9"
+      "sha256": "1ae53e7d6fd0b46e302ba3d73db7a9161b74053db2af7b5305c2c8b609dcd696"
     },
     {
       "source": "honest-degradation/SKILL.md",
@@ -139,7 +139,7 @@
     },
     {
       "source": "pipeline-trust/SKILL.md",
-      "sha256": "4fa6f7820d1f5d9d523bf41bcc4c8b089334b5393d8ec5c59c3369e8903c5d89"
+      "sha256": "e8644dca0dffb4a3798e0f5e2a3c263d6c2fff20022166289660016af107b048"
     },
     {
       "source": "purple-team-exercise/SKILL.md",
@@ -151,7 +151,7 @@
     },
     {
       "source": "remediation-driven-reporting/SKILL.md",
-      "sha256": "a3b7a820a5c90e2fb0ef5022c7d1848bd741f7d4e244854fe83197c6778b77ce"
+      "sha256": "ae35d77efe1fb09b1410c1febda2734f5da854891256867c2c08676824e6bffb"
     },
     {
       "source": "tamper-evident-audit-chain/SKILL.md",

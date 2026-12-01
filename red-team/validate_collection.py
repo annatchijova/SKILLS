@@ -10,7 +10,7 @@ import subprocess
 from pathlib import Path
 
 UPSTREAM_REVISION = "a8de813edc9f66f60d44cfe42d47750e89d9930b"
-SNAPSHOT_MANIFEST_SHA = "180bbb9201e7a12e88396c38e239384173e9a975978937e3cddaafdb1e88d90b"
+SNAPSHOT_MANIFEST_SHA = "95b717e3395ae0e6a3186721a32f09cf924ea83c2e902169a8b6044bbfb6754a"
 
 
 def pinned_sources(upstream):
